@@ -1,0 +1,28 @@
+
+# Data processing
+numpy
+pandas
+openpyxl
+
+# Signal processing
+scipy
+
+# Machine learning
+scikit-learn
+xgboost
+joblib
+
+# Visualization
+plotly
+matplotlib
+seaborn
+
+# Backend (later)
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Utilities
+pyyaml
+tqdm
