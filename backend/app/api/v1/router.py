@@ -1,0 +1,10 @@
+
+from fastapi import APIRouter
+
+from app.api.v1.endpoints import health
+
+# Main API router
+api_router = APIRouter()
+
+# Register endpoint modules
+api_router.include_router(health.router)
